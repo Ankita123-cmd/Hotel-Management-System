@@ -1,0 +1,66 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  background: #333;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 60px;
+  background: lightblue;
+}
+
+/* Rooms */
+.room-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.room {
+  border: 1px solid gray;
+  padding: 10px;
+  text-align: center;
+}
+
+.room img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Booking */
+#booking {
+  text-align: center;
+  padding: 30px;
+}
+
+form input, form select {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  background: green;
+  color: white;
+  border: none;
+}

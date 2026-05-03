@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <h1>Hotel Paradise</h1>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#booking">Booking</a>
+  </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h2>Welcome to Luxury Stay</h2>
+  <p>Book your dream room today</p>
+  <button onclick="scrollToBooking()">Book Now</button>
+</section>
+
+<!-- Rooms Section -->
+<section id="rooms">
+  <h2>Our Rooms</h2>
+  <div class="room-container">
+
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945" width="250">
+      <h3>Deluxe Room</h3>
+      <p>₹3000 / night</p>
+    </div>
+
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b" width="250">
+      <h3>Suite Room</h3>
+      <p>₹5000 / night</p>
+    </div>
+
+    <div class="room">
+      <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427" width="250">
+      <h3>Luxury Room</h3>
+      <p>₹8000 / night</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking">
+  <h2>Book Your Room</h2>
+
+  <form id="bookingForm">
+
+    <input type="text" id="name" placeholder="Full Name" required>
+
+    <input type="email" id="email" placeholder="Email" required>
+
+    <input type="date" id="checkin" required>
+
+    <input type="date" id="checkout" required>
+
+    <select id="room" required>
+      <option value="">Select Room</option>
+      <option value="Deluxe">Deluxe</option>
+      <option value="Suite">Suite</option>
+      <option value="Luxury">Luxury</option>
+    </select>
+
+    <button type="submit">Book Now</button>
+
+  </form>
+
+  <p id="msg"></p>
+</section>
+<!-- ✅ FIX: add defer -->
+<script src="./script.js"></script>
+
+</body>
+</html>
